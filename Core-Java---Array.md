@@ -1,5 +1,3 @@
-http://javadevnotes.com/java-sort-array-examples
-
 * Check If Array Contains A Certain Value
 ```
    public static boolean contains(Integer[] arr, Integer item) {

@@ -1,4 +1,18 @@
 * Check If Array Contains A Certain Value
+```
+   public static boolean contains(Integer[] arr, Integer item) {
+      List<Integer> list = Arrays.asList(arr);
+      Set<Integer> set = new HashSet<Integer>(list);
+      return set.contains(item);
+   }
+```
+
+```
+   public static boolean contains(Integer[] arr, Integer item) {
+      return Arrays.stream(arr).anyMatch(item::equals);
+   }
+```
+
 * Double To String 2 Decimal Places Examples
 * Prime Number Program in
 * Tutorial - Read Input From Console

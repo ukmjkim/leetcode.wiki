@@ -39,6 +39,18 @@
 * String Replace Tutorial And Examples
 * String To Float Examples
 * Print Array Examples
+```
+   private static void printArray(int[] anArray) {
+      System.out.println(Arrays.toString(anArray));
+   }
+```
+
+```
+   private static void printArray(int[][][] anArray) {
+      System.out.println(Arrays.deepToString(anArray));
+   }
+```
+
 * Float To String Without Exponential Scientific Notation
 * Left Pad String With Zeros Examples
 * Array Length Examples

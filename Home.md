@@ -1,3 +1,5 @@
+http://javadevnotes.com/java-sort-array-examples
+
 * Check If Array Contains A Certain Value
 ```
    public static boolean contains(Integer[] arr, Integer item) {
@@ -30,10 +32,34 @@
 * Double To String Without Exponential Scientific Notation
 * Integer To String With Commas
 * List to Array Examples
+```
+List<String> myList = new ArrayList<String>();
+myList.add("Apple");
+myList.add("Banana");
+myList.add("Orange");
+String[] myArray = myList.toArray(new String[0]);
+```
+
+```
+List<String> myList = new ArrayList<String>();
+myList.add("Apple");
+myList.add("Banana");
+myList.add("Orange");
+String[] myArray = myList.stream().toArray(String[]::new);
+```
+
 * Long To String Examples
 * Sort Array Examples
 * Float To String 2 Decimal Places Examples
 * ArrayList To Array
+```
+   public static void main(String[] args) {
+      String[] myArray = { "Apple", "Banana", "Orange" };
+      List<String> myList = new ArrayList<String>(Arrays.asList(myArray));
+      myList.add("Guava");
+   }
+```
+
 * String Array Examples
 * Int Array Examples
 * String Replace Tutorial And Examples
@@ -73,4 +99,14 @@
 * Array To String
 * String Split Count Examples
 * Split String Into Array Of Integers Example
+```
+   public static void main(String[] args) {
+      String sampleString = "Cat,Dog,Elephant";
+      String[] items = sampleString.split(",");
+      List<String> itemList = new ArrayList<String>(Arrays.asList(items));
+      itemList.add("Fox");
+      System.out.println(itemList);
+   }
+```
+
 * Initialize Array Examples
